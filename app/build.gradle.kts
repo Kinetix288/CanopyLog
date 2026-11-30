@@ -144,3 +144,24 @@ dependencies {
   "ksp"(libs.androidx.room.compiler)
   // "ksp"(libs.moshi.kotlin.codegen)
 }
+
+val copyDebugApk = tasks.register("copyDebugApk") {
+  val sourceApk = layout.buildDirectory.file("outputs/apk/debug/app-debug.apk")
+  val targetApk = rootProject.layout.projectDirectory.file("CanopyLog-debug.apk")
+  inputs.file(sourceApk)
+  outputs.file(targetApk)
+  mustRunAfter("assembleDebug")
+  doLast {
+    val src = sourceApk.get().asFile
+    if (src.exists()) {
+      src.copyTo(targetApk.asFile, overwrite = true)
+    }
+  }
+}
+
+tasks.configureEach {
+  if (name == "assembleDebug") {
+    finalizedBy(copyDebugApk)
+  }
+}
+
