@@ -1,1 +1,1 @@
-just download the .apk file named CanopyLog-debug.apk to install and android.
+just download the .apk file named CanopyLog-debug.apk to install on android.
