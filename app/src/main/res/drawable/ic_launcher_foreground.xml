@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle geometric canopy / single-line minimalist sprout + droplet centered in 66dp safe zone (21..87) -->
+    <!-- Outer subtle canopy arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,62 C34,46 43,36 54,30 C65,36 74,46 74,62 C74,72 65,78 54,78 C43,78 34,72 34,62 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#6EE7B7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Central stem line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,77 L54,47"
+        android:strokeWidth="2.8"
+        android:strokeColor="#6EE7B7"
+        android:strokeLineCap="round" />
+
+    <!-- Left minimalist sprout leaf -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,64 C46,64 41,58 41,50 C49,50 54,55 54,64 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#86EFAC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Right minimalist sprout leaf -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,58 C62,58 67,52 67,44 C59,44 54,49 54,58 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#86EFAC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Subtle water droplet accent at crown -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M54,34 C56.2,37.2 57.5,39.3 57.5,41.2 C57.5,43.2 55.9,44.7 54,44.7 C52.1,44.7 50.5,43.2 50.5,41.2 C50.5,39.3 51.8,37.2 54,34 Z" />
+</vector>

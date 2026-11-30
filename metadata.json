@@ -1,0 +1,6 @@
+{
+  "name": "CanopyLog",
+  "description": "Offline-first dark-mode cannabis grow journal and plant lifecycle tracker with VPD/pH/EC analytics and quiet-hours watering reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
